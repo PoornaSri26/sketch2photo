@@ -1,0 +1,7 @@
+torch>=2.2
+numpy>=1.26
+scikit-learn>=1.4      # ROC-AUC, Platt scaling
+PyYAML>=6.0
+# optional, for the real pipeline:
+# insightface>=0.7      # ArcFace/AdaFace backbones
+# wandb>=0.17

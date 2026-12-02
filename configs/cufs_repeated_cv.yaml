@@ -1,0 +1,40 @@
+# Identity-disjoint, repeated k-fold on CUFS-style data.
+#
+# CUFS-CUHK is 188 identities: a single 10% test split is ~19 identities, so one split cannot
+# support a claim. This config tests every identity once per repeat and averages.
+protocol: identity_disjoint_repeated_kfold
+
+data:
+  root: data/synthetic
+  n_identities: 80
+  n_distractors: 160
+  seed: 0
+  train_styles: [pencil, charcoal]     # 'forensic' is held out as the domain-gap style
+
+split:
+  folds: 5
+  repeats: 2
+  seed: 0
+
+model:
+  width: 16
+  emb: 128
+  dim: 64
+  rank: 4                              # LoRA-style adapter rank
+
+train:
+  epochs: 20
+  steps_per_epoch: 30
+  identities_per_batch: 8
+  samples_per_identity: 4
+  lr: 0.001
+  weight_decay: 0.01
+  triplet_margin: 0.3
+  use_arcface: true
+  arcface_weight: 0.5
+
+seeds: [0, 1, 2]
+
+eval:
+  shortlist_k: 5
+  abstain_band: 0.05

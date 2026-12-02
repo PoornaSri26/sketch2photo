@@ -1,0 +1,33 @@
+# 1-minute smoke config: proves the code paths, produces numbers that mean nothing.
+protocol: identity_disjoint_repeated_kfold
+
+data:
+  root: data/smoke
+  n_identities: 24
+  n_distractors: 24
+  seed: 0
+  train_styles: [pencil, charcoal]
+
+split:
+  folds: 3
+  repeats: 1
+  seed: 0
+
+model:
+  width: 8
+  emb: 32
+  dim: 16
+  rank: 2
+
+train:
+  epochs: 2
+  steps_per_epoch: 4
+  identities_per_batch: 4
+  samples_per_identity: 4
+  lr: 0.002
+  weight_decay: 0.01
+  triplet_margin: 0.3
+  use_arcface: true
+  arcface_weight: 0.5
+
+seeds: [0]

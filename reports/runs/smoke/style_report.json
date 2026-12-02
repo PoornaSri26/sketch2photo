@@ -1,0 +1,57 @@
+{
+  "fold": 0,
+  "note": "held-out style is a proxy for the real sketch gap, not a substitute",
+  "per_style": {
+    "charcoal": {
+      "auc": 0.39623128549303044,
+      "ece_impostors": 0.004122683182204883,
+      "mAP": 0.05027084430197551,
+      "n_gallery": 32,
+      "platt": {
+        "a": 0.024166112535673773,
+        "b": -5.511247456448337
+      },
+      "rank1": 0.0,
+      "rank10": 0.0,
+      "rank20": 0.625,
+      "rank5": 0.0,
+      "style": "charcoal",
+      "tar@far1e-2": 0.0,
+      "tar@far1e-3": 0.0
+    },
+    "forensic": {
+      "auc": 0.3960376871450697,
+      "ece_impostors": 0.0041228524718393235,
+      "mAP": 0.050715890741603986,
+      "n_gallery": 32,
+      "platt": {
+        "a": 0.02423850368804059,
+        "b": -5.511296577679659
+      },
+      "rank1": 0.0,
+      "rank10": 0.0,
+      "rank20": 0.625,
+      "rank5": 0.0,
+      "style": "forensic",
+      "tar@far1e-2": 0.0,
+      "tar@far1e-3": 0.0
+    },
+    "pencil": {
+      "auc": 0.39681208053691275,
+      "ece_impostors": 0.0041227833385674,
+      "mAP": 0.05104483811002504,
+      "n_gallery": 32,
+      "platt": {
+        "a": 0.02418180064679873,
+        "b": -5.511249435394191
+      },
+      "rank1": 0.0,
+      "rank10": 0.0,
+      "rank20": 0.625,
+      "rank5": 0.0,
+      "style": "pencil",
+      "tar@far1e-2": 0.0,
+      "tar@far1e-3": 0.0
+    }
+  }
+}

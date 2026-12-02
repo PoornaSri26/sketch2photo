@@ -1,0 +1,57 @@
+{
+  "caveat": "synthetic sanity data unless data.root holds CUFS/CUFSF",
+  "config": "configs/smoke.yaml",
+  "git_commit": "c6688c4",
+  "metrics": {
+    "auc": {
+      "mean": 0.5042770894280961,
+      "n": 3,
+      "std": 0.054118698266240765
+    },
+    "mAP": {
+      "mean": 0.10530863715724219,
+      "n": 3,
+      "std": 0.07453604456445057
+    },
+    "rank1": {
+      "mean": 0.041666666666666664,
+      "n": 3,
+      "std": 0.07216878364870323
+    },
+    "rank10": {
+      "mean": 0.20833333333333334,
+      "n": 3,
+      "std": 0.19094065395649334
+    },
+    "rank20": {
+      "mean": 0.6666666666666666,
+      "n": 3,
+      "std": 0.07216878364870323
+    },
+    "rank5": {
+      "mean": 0.041666666666666664,
+      "n": 3,
+      "std": 0.07216878364870323
+    },
+    "tar@far1e-2": {
+      "mean": 0.0,
+      "n": 3,
+      "std": 0.0
+    },
+    "tar@far1e-3": {
+      "mean": 0.0,
+      "n": 3,
+      "std": 0.0
+    }
+  },
+  "n_folds": 3,
+  "n_rows": 3,
+  "protocol": "identity-disjoint repeated k-fold, enlarged gallery with distractors",
+  "repeats": 1,
+  "run_id": "smoke_sketch",
+  "seeds": [
+    0
+  ],
+  "split_hash": "d3a1b5c6845b9fda0b4b12ba5ad43247af970d48",
+  "wall_seconds": 19.2
+}
